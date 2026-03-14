@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+langchain-groq
+langchain-core
+langchain
+gspread
+oauth2client
+python-dotenv
+pinecone-client
+langchain-pinecone
+langchain-google-genai

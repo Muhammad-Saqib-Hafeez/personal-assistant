@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+.venv
+venv/
+env/
+.env
+.git
+.vscode/
+
+# --- IGNORE FRONTEND FOLDERS ---
+portfolio-web/
+frontend/
+
+# --- IGNORE LOCAL DATABASE ---
+leads_database.csv
